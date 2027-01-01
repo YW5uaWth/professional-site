@@ -1,0 +1,48 @@
+---
+import Icon from "@/src/components/Icon.astro";
+
+const attributions = [
+  { label: "Background", href: "https://codepen.io/DouglasGlover/pen/ZELVJOm", icon: "arrow-up-right"},
+  { label: "Site template", href: "https://obsfx.github.io/", icon: "arrow-up-right"},
+  { label: "Sperm whale asset", href: "https://www.canva.com/p/hwylieart-images/", icon: "arrow-up-right" },
+  { label: "Sperm whale silhouette asset", href: "https://www.canva.com/p/kombetz/", icon: "arrow-up-right" },
+  { label: "Sperm whale site icon", href: "https://www.flaticon.com/authors/magnific", icon: "arrow-up-right" },
+  { label: "GIF animated by me on Cavalry", href: "https://cavalry.studio/en/", icon: "arrow-up-right" },
+] as const;
+---
+<h5>Attribution:</h5>
+<ul class="attributions">
+  {
+    attributions.map(({ label, href, icon }) => {
+      return (
+        <li>
+          <a href={href} target="_blank" rel="noreferrer">
+            {label}
+            <Icon name={icon} />
+          </a>
+        </li>
+      );
+    })
+  }
+</ul>
+
+<style>
+  .attributions {
+    display: grid;
+    gap: 0.35rem;
+    padding: 0;
+    list-style: none;
+    font-size: 0.9375rem;
+  }
+
+  .attributions a {
+    color: var(--fg-muted);
+    text-decoration: none;
+    transition: color 160ms ease-out;
+  }
+
+  .attributions a:hover,
+  .attributions a:focus-visible {
+    color: var(--fg);
+  }
+</style>

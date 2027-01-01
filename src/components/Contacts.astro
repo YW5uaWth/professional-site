@@ -5,15 +5,9 @@ const contacts = [
   { label: "hello@annikaarguell.es", href: "mailto:hello@annikaarguell.es", icon: "mail" },
   { label: "Linkedin", href: "https://www.linkedin.com/in/a-nnika/", icon: "arrow-up-right" },
   { label: "Cal", href: "https://cal.com/a.nnika", icon: "arrow-up-right" },
-  { label: "[Attribution] Background", href: "https://codepen.io/DouglasGlover/pen/ZELVJOm", icon: "arrow-up-right"},
-  { label: "[Attribution] Site template", href: "https://obsfx.github.io/", icon: "arrow-up-right"},
-  { label: "[Attribution] Sperm whale asset", href: "https://www.canva.com/p/hwylieart-images/", icon: "arrow-up-right" },
-  { label: "[Attribution] Sperm whale silhouette asset", href: "https://www.canva.com/p/kombetz/", icon: "arrow-up-right" },
-  { label: "[Attribution] Sperm whale site icon", href: "https://www.flaticon.com/authors/magnific" },
-  { label: "GIF animated by me on Cavalry", href: "https://cavalry.studio/en/", icon: "arrow-up-right" },
 ] as const;
 ---
-
+<h5>Contacts:</h5>
 <ul class="contacts">
   {
     contacts.map(({ label, href, icon }) => {
@@ -28,6 +22,7 @@ const contacts = [
     })
   }
 </ul>
+<p></p>
 
 <style>
   .contacts {

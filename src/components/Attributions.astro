@@ -3,14 +3,15 @@ import Icon from "@/src/components/Icon.astro";
 
 const attributions = [
   { label: "Background", href: "https://codepen.io/DouglasGlover/pen/ZELVJOm", icon: "arrow-up-right"},
-  { label: "Site template", href: "https://obsfx.github.io/", icon: "arrow-up-right"},
+  { label: "Source code", href: "https://obsfx.github.io/", icon: "arrow-up-right"},
   { label: "Sperm whale asset", href: "https://www.canva.com/p/hwylieart-images/", icon: "arrow-up-right" },
   { label: "Sperm whale silhouette asset", href: "https://www.canva.com/p/kombetz/", icon: "arrow-up-right" },
   { label: "Sperm whale site icon", href: "https://www.flaticon.com/authors/magnific", icon: "arrow-up-right" },
-  { label: "GIF animated by me on Cavalry", href: "https://cavalry.studio/en/", icon: "arrow-up-right" },
+  { label: "Sleeping whales GIF animated by me", href: "https://cavalry.studio/en/", icon: "arrow-up-right" },
 ] as const;
 ---
-Attribution:
+<section class="link-section">
+<p>Attribution:</p>
 <ul class="attributions">
   {
     attributions.map(({ label, href, icon }) => {
@@ -25,8 +26,15 @@ Attribution:
     })
   }
 </ul>
+</section>
 
 <style>
+
+  .link-section {
+    display: grid;
+    gap: 0.35rem;
+  }
+
   .attributions {
     display: grid;
     gap: 0.35rem;

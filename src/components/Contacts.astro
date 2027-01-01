@@ -7,6 +7,7 @@ const contacts = [
   { label: "Cal", href: "https://cal.com/a.nnika", icon: "arrow-up-right" },
 ] as const;
 ---
+<section class="link-section">
 <p>Let's chat:</p>
 <ul class="contacts">
   {
@@ -22,8 +23,15 @@ const contacts = [
     })
   }
 </ul>
+</section>
 
 <style>
+
+  .link-section {
+  display: grid;
+  gap: 0.35rem;
+  }
+
   .contacts {
     display: grid;
     gap: 0.35rem;

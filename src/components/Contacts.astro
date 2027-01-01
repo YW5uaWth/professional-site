@@ -7,7 +7,7 @@ const contacts = [
   { label: "Cal", href: "https://cal.com/a.nnika", icon: "arrow-up-right" },
 ] as const;
 ---
-<h5>Contacts:</h5>
+<p>Let's chat:</p>
 <ul class="contacts">
   {
     contacts.map(({ label, href, icon }) => {
@@ -22,7 +22,7 @@ const contacts = [
     })
   }
 </ul>
-<p></p>
+<br/>
 
 <style>
   .contacts {

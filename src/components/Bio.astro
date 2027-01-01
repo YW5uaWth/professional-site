@@ -1,43 +1,19 @@
 ---
-import { Experience } from "@/src/lib/experience";
 import ExternalLink from "@/src/components/ExternalLink.astro";
-import ResumeButton from "@/src/components/ResumeButton.astro";
 ---
 
 <div class="bio">
-  <p class="intro">A full-stack developer based in Izmir, Turkey.</p>
-  <ResumeButton />
+  <p class="intro">An emerging contemporary artist based in Asia.</p>
   <p>
-    Working at <ExternalLink href="https://www.oakslab.com/">OAK'S LAB</ExternalLink>, helping products
-    succeed as part of international teams at European and US-based companies. <span
-      class="experience"
-      tabindex="0"
-      aria-describedby="career-start"
-      data-orb-focus="1"
-      ><span data-experience>{Experience.format(new Date())}</span><span
-        class="experience__tooltip"
-        role="tooltip"
-        id="career-start">Started my professional career in {Experience.careerStartLabel}</span
-      ></span
-    > of experience in software development.
+    Right now, I'm on a new path. I'm healing my inner child by reconnecting with my first love, arts and design. I have decided to forego a traditional career path in pursuance of my calling. Usually when I say that, people ask me what I'm working on or what my calling is. But I'd rather show, not tell. My calling and my progress will be evident in the projects I will be releasing in due time. <ExternalLink href="https://bsky.app/profile/annikaarguell.es">So please stay tuned!<ExternalLink>
   </p>
   <p>
-    Outside of work, building tools like <ExternalLink href="https://github.com/obsfx/trekker" orb={0}>trekker</ExternalLink>, <ExternalLink href="https://github.com/obsfx/promptscout" orb={1}>promptscout</ExternalLink>, and <ExternalLink href="https://github.com/obsfx/oversee" orb={2}>oversee</ExternalLink> to improve AI productivity.
-    Previously built various <ExternalLink href="https://github.com/obsfx/zero-ld46">games</ExternalLink>, <ExternalLink href="https://github.com/obsfx/libgen-downloader">TUI tools</ExternalLink>, <ExternalLink href="https://omercan.io/m3k">toy programming languages</ExternalLink>, and <ExternalLink href="https://github.com/obsfx/lurkdown">compilers</ExternalLink> just for fun.
+    In the past, I have had quite the squiggly career. I have a background in Graphic Design, Computer Science, Instructional Design, Process Design, Business Analysis, Social Media Management, Web Design, and Implementation Design.
   </p>
   <p>
-    A former passionate Vim user who rarely opens Neovim anymore. These days, spending most of my time
-    with Claude. Built <ExternalLink href="https://github.com/obsfx/oversee" orb={2}>oversee</ExternalLink> to avoid opening an editor entirely.
+    When I'm just out in the world being a person, I am a cat mom of 10 (I rescue cats). I advocate for mental health awareness. I enjoy sampling tea and I love reading about esoteric subjects. This year's resolush: Practicing <ExternalLink href="https://youtu.be/vAAO4wN_TSg?si=2-4r1-fLOdZVRp4K">Josh Czuba's advice</ExternalLink> by <ExternalLink href="https://trackbear.app/@a-nnika">writing</ExternalLink>, <ExternalLink href="https://www.strava.com/athletes/a-nnika">exercising</ExternalLink>, and reading as much as I can in my day-to-day.
   </p>
 </div>
-
-<script>
-  import { ExperienceClock } from "@/src/lib/experience-clock";
-  import { TooltipBounds } from "@/src/lib/tooltip-bounds";
-
-  ExperienceClock.start();
-  TooltipBounds.start();
-</script>
 
 <style>
   .bio {
@@ -59,44 +35,5 @@ import ResumeButton from "@/src/components/ResumeButton.astro";
     text-wrap: balance;
   }
 
-  .experience {
-    position: relative;
-    color: var(--fg);
-    white-space: nowrap;
-    cursor: help;
-    text-decoration: underline dotted;
-    text-decoration-thickness: 1px;
-    text-decoration-color: var(--line);
-    text-underline-offset: 0.22em;
-  }
-
-  .experience__tooltip {
-    position: absolute;
-    inset-block-end: calc(100% + 0.5rem);
-    inset-inline-start: 50%;
-    inline-size: max-content;
-    max-inline-size: calc(100vw - 1.5rem);
-    translate: calc(-50% + var(--tooltip-shift, 0px)) 0;
-    transform: translateY(0.25rem);
-    padding: 0.55rem 0.65rem;
-    border-radius: 0.5rem;
-    background: var(--fg);
-    color: var(--bg);
-    font-size: 0.8125rem;
-    line-height: 1.3;
-    text-align: center;
-    text-box: trim-both cap alphabetic;
-    white-space: normal;
-    opacity: 0;
-    pointer-events: none;
-    transition:
-      opacity 160ms ease-out,
-      transform 160ms ease-out;
-  }
-
-  .experience:hover .experience__tooltip,
-  .experience:focus-visible .experience__tooltip {
-    opacity: 1;
-    transform: none;
-  }
+ 
 </style>

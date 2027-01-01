@@ -1,0 +1,67 @@
+<div class="lights" aria-hidden="true">
+  <div class="light"></div>
+  <div class="light"></div>
+  <div class="light"></div>
+  <div class="light"></div>
+  <div class="light"></div>
+</div>
+
+<style>
+  .lights {
+    position: absolute;
+    z-index: 0;
+    inset: -25vh -5vw;
+    display: flex;
+    justify-content: center;
+    overflow: hidden;
+    pointer-events: none;
+    transform: rotate(5deg);
+  }
+
+  .light {
+    flex: 0 0 1px;
+    block-size: 100%;
+    background: rgb(255 255 255 / 0.1);
+    box-shadow: 0 0 20px white;
+    animation: light-drift 7s ease-in-out infinite alternate;
+  }
+
+  .light:nth-child(2) {
+    box-shadow: 0 0 20px white, 0 0 40px white, 0 0 50px white;
+    animation-duration: 9s;
+    animation-delay: -3s;
+  }
+
+  .light:nth-child(3) {
+    box-shadow: 0 0 30px white, 0 0 20px white, 0 0 30px white;
+    animation-duration: 5s;
+    animation-delay: -1s;
+  }
+
+  .light:nth-child(4) {
+    animation-duration: 10s;
+    animation-delay: -6s;
+  }
+
+  .light:nth-child(5) {
+    box-shadow: 0 0 20px white, 0 0 40px white, 0 0 50px white;
+    animation-duration: 3s;
+    animation-delay: -2s;
+  }
+
+  @keyframes light-drift {
+    from {
+      transform: translateX(-100px);
+    }
+
+    to {
+      transform: translateX(100px);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .light {
+      animation: none;
+    }
+  }
+</style>

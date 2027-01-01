@@ -1,12 +1,13 @@
 ---
 import Bio from "@/src/components/Bio.astro";
 import Contacts from "@/src/components/Contacts.astro";
-import OrbCanvas from "@/src/components/OrbCanvas.astro";
+import LightBeams from "@/src/components/LightBeams.astro";
 ---
 
 <div class="home">
+  <LightBeams />
   <div class="visual">
-    <OrbCanvas />
+    <img src="/whales-asleep.gif" alt="Sperm Whales Asleep" />
   </div>
   <main class="copy">
     <Bio />
@@ -25,6 +26,7 @@ import OrbCanvas from "@/src/components/OrbCanvas.astro";
 
   .copy {
     position: relative;
+    z-index: 2;
     display: flex;
     flex-direction: column;
     gap: 3rem;
@@ -35,6 +37,7 @@ import OrbCanvas from "@/src/components/OrbCanvas.astro";
 
   .visual {
     position: absolute;
+    z-index: 1;
     inset-block-start: 0;
     inset-inline-start: 50%;
     inline-size: 130vw;
@@ -45,6 +48,13 @@ import OrbCanvas from "@/src/components/OrbCanvas.astro";
     --orb-anchor-x: 0.5;
     --orb-anchor-y: 0;
     --orb-scale: 2.9;
+  }
+
+  .visual img {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: contain;
   }
 
   @media (min-width: 960px) {

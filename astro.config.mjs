@@ -2,7 +2,7 @@
 import { defineConfig, fontProviders } from "astro/config";
 
 export default defineConfig({
-  site: "https://omercan.io",
+  site: "https://annikaarguell.es/",
   output: "static",
   fonts: [
     {
